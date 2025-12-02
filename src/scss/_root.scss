@@ -1,0 +1,75 @@
+@use "sass:map";
+
+$screen-breakpoint-sm: 30em;
+$screen-breakpoint-md: 48em;
+$screen-breakpoint-lg: 62em;
+$screen-breakpoint-xl: 75em;
+$screen-breakpoint-xxl: 90em;
+$spacing: .25rem;
+
+$colors: (
+        gray-900: #1E212C,
+        gray-800: #424551,
+        gray-700: #787A80,
+        gray-600: #9A9CA5,
+        gray-400: #D7DADD,
+        primary: #FF3F3A,
+        success: #03CEA4,
+        info: #5A87FC,
+        warning: #F89828,
+        danger: #FF4242,
+);
+
+$text-sizes: (
+        xs: 12px,
+        sm: 14px,
+        base: 16px,
+        lg: 18px,
+        xl: 20px,
+        "2xl": 22px,
+        "3xl": 24px,
+        "4xl": 26px,
+        "5xl": 28px,
+        "6xl": 30px,
+        "7xl": 32px,
+        "8xl": 34px,
+        "9xl": 36px,
+        "10xl": 38px,
+        "11xl": 40px,
+        "12xl": 42px,
+        "13xl": 44px,
+        "14xl": 46px,
+);
+
+$text-weights: (
+        thin: 100,
+        extralight: 200,
+        light: 300,
+        normal: 400,
+        medium: 500,
+        semibold: 600,
+        bold: 700,
+        extrabold: 800,
+        black: 900
+);
+
+:root {
+  --color-gray-900: #{map.get($colors, gray-900)};
+  --color-gray-800: #{map.get($colors, gray-800)};
+  --color-gray-700: #{map.get($colors, gray-700)};
+  --color-gray-600: #{map.get($colors, gray-600)};
+  --color-gray-400: #{map.get($colors, gray-400)};
+  --color-primary: #{map.get($colors, primary)};
+  --color-success: #{map.get($colors, success)};
+  --color-info: #{map.get($colors, info)};
+  --color-warning: #{map.get($colors, warning)};
+  --color-danger: #{map.get($colors, danger)};
+
+  --screen-breakpoint-sm: #{$screen-breakpoint-sm};
+  --screen-breakpoint-md: #{$screen-breakpoint-md};
+  --screen-breakpoint-lg: #{$screen-breakpoint-lg};
+  --screen-breakpoint-xl: #{$screen-breakpoint-xl};
+  --screen-breakpoint-xxl: #{$screen-breakpoint-xxl};
+
+  --spacing: #{$spacing};
+}

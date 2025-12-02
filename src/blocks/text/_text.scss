@@ -1,0 +1,50 @@
+@use '../../scss/root' as *;
+
+.text {
+  color: #1E212C;
+
+  &_color_none {
+    color: inherit;
+  }
+
+  &_color_none {
+    color: inherit;
+  }
+
+  &_color {
+    @each $name, $val in $colors {
+      &_#{$name} {
+        color: $val;
+      }
+    }
+  }
+
+  &_mode {
+    &_capitalize {
+      text-transform: capitalize;
+    }
+    &_uppercase {
+      text-transform: uppercase;
+    }
+  }
+
+  &_weight {
+    @each $name, $weight in $text-weights {
+      &_#{$name + ""} {
+        font-weight: $weight;
+      }
+    }
+  }
+
+  &_size {
+    @each $name, $size in $text-sizes {
+      &_#{$name} {
+        font-size: $size;
+
+        @media (max-width: $screen-breakpoint-md) {
+          font-size: calc(#{$size} / 1.25);
+        }
+      }
+    }
+  }
+}

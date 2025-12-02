@@ -1,0 +1,36 @@
+@use '../../scss/root' as *;
+
+.search-input {
+  position: relative;
+  width: 250px;
+  height: 44px;
+  display: flex;
+
+  &__input {
+    width: 100%;
+    padding: 0.5rem 2.5rem 0.5rem 0.75rem;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: border-color 0.2s;
+
+    &:focus {
+      border-color: #007bff;
+    }
+  }
+
+  &__icon {
+    position: absolute;
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1rem;
+    height: 1rem;
+    pointer-events: none;
+  }
+
+  @media (max-width: #{$screen-breakpoint-md}) {
+    width: 100%;
+  }
+}

@@ -1,0 +1,149 @@
+@use './root' as *;
+
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-row {
+  flex-direction: row;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+.flex-col-reverse {
+  flex-direction: column-reverse;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+$max-spacing: 8;
+@for $i from 1 through $max-spacing {
+  .gap-#{$i} {
+    gap: calc(var(--spacing) * #{$i});
+  }
+}
+
+@for $i from 1 through $max-spacing {
+  .mt-#{$i} {
+    margin-top: calc(var(--spacing) * #{$i});
+  }
+  .mb-#{$i} {
+    margin-bottom: calc(var(--spacing) * #{$i});
+  }
+  .ml-#{$i} {
+    margin-left: calc(var(--spacing) * #{$i});
+  }
+  .mr-#{$i} {
+    margin-right: calc(var(--spacing) * #{$i});
+  }
+  .mx-#{$i} {
+    margin-inline: calc(var(--spacing) * #{$i});
+  }
+  .my-#{$i} {
+    margin-block: calc(var(--spacing) * #{$i});
+  }
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.my-auto {
+  margin-block: auto;
+}
+
+@for $i from 1 through $max-spacing {
+  .pt-#{$i} {
+    padding-top: calc(var(--spacing) * #{$i});
+  }
+  .pb-#{$i} {
+    padding-bottom: calc(var(--spacing) * #{$i});
+  }
+  .pl-#{$i} {
+    padding-left: calc(var(--spacing) * #{$i});
+  }
+  .pr-#{$i} {
+    padding-right: calc(var(--spacing) * #{$i});
+  }
+  .px-#{$i} {
+    padding-inline: calc(var(--spacing) * #{$i});
+  }
+  .py-#{$i} {
+    padding-block: calc(var(--spacing) * #{$i});
+  }
+}
+
+@each $name, $size in $text-sizes {
+  .font-#{$name + ""} {
+    font-size: $size;
+  }
+}
+
+@each $name, $weight in $text-weights {
+  .font-#{$name + ""} {
+    font-weight: $weight;
+  }
+}
+
+.leading-none {
+  line-height: 1;
+}
+.leading-tight {
+  line-height: 1.25;
+}
+.leading-snug {
+  line-height: 1.375;
+}
+.leading-normal {
+  line-height: 1.5;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+.cursor-default {
+  cursor: default;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-around {
+  justify-content: space-around;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+.items-center {
+  align-items: center;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-baseline {
+  align-items: baseline;
+}
+
+.text-start {
+  text-align: start;
+}
+.text-center {
+  text-align: center;
+}
+.text-end {
+  text-align: end;
+}

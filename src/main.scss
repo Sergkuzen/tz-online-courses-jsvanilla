@@ -1,0 +1,11 @@
+@use "./scss/root";
+@use "./scss/base";
+@use "./scss/utilities";
+
+@use "./blocks/container/container";
+@use "blocks/text/text";
+@use "./blocks/sort-menu/sort-menu";
+@use "./blocks/search-input/search-input";
+@use "./blocks/courses/courses";
+@use "./blocks/badge/badge";
+@use "./blocks/load-more/load-more";

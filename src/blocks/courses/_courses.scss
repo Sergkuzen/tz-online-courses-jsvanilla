@@ -1,0 +1,61 @@
+@use '../../scss/root' as *;
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--spacing) * 4);
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    cursor: pointer;
+
+    &_inactive {
+      display: none;
+    }
+
+    &-image {
+      width: 100%;
+    }
+
+    &-content {
+      padding: calc(var(--spacing) * 4);
+      display: flex;
+      flex-direction: column;
+      gap: calc(var(--spacing) * 2);
+    }
+
+    &-badge {
+      width: fit-content !important;
+
+      &_marketing {
+        background-color: var(--color-success);
+      }
+
+      &_management {
+        background-color: var(--color-info);
+      }
+
+      &_recruting {
+        background-color: var(--color-warning);
+      }
+
+      &_design {
+        background-color: #F52F6E;
+      }
+
+      &_development {
+        background-color: #7772F1;
+      }
+    }
+  }
+}
+
+@media (max-width: #{$screen-breakpoint-md}) {
+  .courses {
+    grid-template-columns: repeat(2, 1fr);
+    gap: calc(var(--spacing) * 2);
+  }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+    <title>Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container flex flex-col gap-8">
+        <div class="text-center">
+            <h6 class="text text_size_base text_mode_uppercase">Enjoy your studying!</h6>
+            <h1 class="text text_size_14xl">Our online courses</h1>
+        </div>
+        <div class="flex flex-wrap justify-between items-center gap-3">
+            <div class="sort-menu" id="sort-menu">
+                <div class="sort-menu__item sort-menu__item_active" data-value="all">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">All<sup class="sort-menu__digit">9</sup></div>
+                </div>
+                <div class="sort-menu__item" data-value="marketing">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">Marketing<sup class="sort-menu__digit">2</sup></div>
+                </div>
+                <div class="sort-menu__item" data-value="management">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">Management<sup class="sort-menu__digit">2</sup></div>
+                </div>
+                <div class="sort-menu__item" data-value="recruting">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">HR & Recruting<sup class="sort-menu__digit">2</sup></div>
+                </div>
+                <div class="sort-menu__item" data-value="design">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">Design<sup class="sort-menu__digit">2</sup></div>
+                </div>
+                <div class="sort-menu__item" data-value="development">
+                    <div class="text text_weight_bold sort-menu__text text_size_base">Development<sup class="sort-menu__digit">1</sup></div>
+                </div>
+            </div>
+            <div class="search-input">
+                <input type="text" id="search-input" class="search-input__input" placeholder="Search course..." aria-label="Search Input" />
+                <div class="search-input__icon">
+                    <img src="assets/images/icons/search.svg" alt="Search" />
+                </div>
+            </div>
+        </div>
+        <div class="courses" id="courses">
+            <div class="courses__item" data-id="1">
+                <img class="courses__item-image" src="assets/images/marketing_jerome.png" alt="Marketing" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_marketing">
+                        <span class="text text_size_sm text_color_none" data-category="marketing">Marketing</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="The Ultimate Google Ads Training Course">The Ultimate Google Ads Training Course</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$100</span><span class="text_color_gray-700"> | by Jerome Bell</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="2">
+                <img class="courses__item-image" src="assets/images/management_marvin.png" alt="Management" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_management">
+                        <span class="text text_size_sm text_color_none" data-category="management">Management</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Product Management Fundamentals">Product Management Fundamentals</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$480</span><span class="text_color_gray-700"> | by Marvin McKinney</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="3">
+                <img class="courses__item-image" src="assets/images/recruting_leslie.png" alt="Recruting" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_recruting">
+                        <span class="text text_size_sm text_color_none" data-category="recruting">HR & Recruting</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="HR  Management and Analytics">HR  Management and Analytics</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$200</span><span class="text_color_gray-700"> | by Leslie Alexander Li</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="4">
+                <img class="courses__item-image" src="assets/images/marketing_kristin.png" alt="Marketing" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_marketing">
+                        <span class="text text_size_sm text_color_none" data-category="marketing">Marketing</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Brand Management & PR Communications">Brand Management & PR Communications</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$530</span><span class="text_color_gray-700"> | by Kristin Watson</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="5">
+                <img class="courses__item-image" src="assets/images/design_guy.png" alt="Design" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_design">
+                        <span class="text text_size_sm text_color_none" data-category="design">Design</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Graphic Design Basic">Graphic Design Basic</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$500</span><span class="text_color_gray-700"> | by Guy Hawkins</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="6">
+                <img class="courses__item-image" src="assets/images/management_dianne.png" alt="Management" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_management">
+                        <span class="text text_size_sm text_color_none" data-category="management">Management</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Business Development Management">Business Development Management</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$400</span><span class="text_color_gray-700"> | by Dianne Russell</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="7">
+                <img class="courses__item-image" src="assets/images/dev_brooklyn.png" alt="Dev" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_development">
+                        <span class="text text_size_sm text_color_none" data-category="development">Development</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Highload Software Architecture">Highload Software Architecture</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$600</span><span class="text_color_gray-700"> | by Brooklyn Simmons</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="8">
+                <img class="courses__item-image" src="assets/images/recruting_kathryn.png" alt="Recruting" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_recruting">
+                        <span class="text text_size_sm text_color_none" data-category="recruting">HR & Recruting</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="Human Resources – Selection and Recruitment">Human Resources – Selection and Recruitment</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$150</span><span class="text_color_gray-700"> | by Kathryn Murphy</span>
+                    </div>
+                </div>
+            </div>
+            <div class="courses__item" data-id="9">
+                <img class="courses__item-image" src="assets/images/design_cody.png" alt="Design" />
+                <div class="courses__item-content">
+                    <div class="badge courses__item-badge courses__item-badge_design">
+                        <span class="text text_size_sm text_color_none" data-category="design">Design</span>
+                    </div>
+                    <h6 class="text text_size_xl leading-normal" data-name="User Experience. Human-centered Design">User Experience. Human-centered Design</h6>
+                    <div class="text text_size_lg">
+                        <span class="text_color_danger text_weight_bold">$240</span><span class="text_color_gray-700"> | by Cody Fisher</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center">
+            <div class="load-more">
+                <img src="assets/images/icons/refresh.svg" alt="Refresh" />
+                <div class="text text_size_base load-more__text">Load more</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
